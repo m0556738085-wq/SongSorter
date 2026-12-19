@@ -243,9 +243,17 @@ class MainActivity : Activity() {
 
     private fun containsAny(text: String, words: List<String>) = words.any { text.contains(it) }
 
+      private val CUT_REGEX = Regex(
+        """\s+[-–—]\s+|\s*[(\[{<]|\s*[,;/|]\s*|\s+(feat\.?|ft\.?|featuring)\s+|\s+עם\s+""",
+        RegexOption.IGNORE_CASE
+    )
+
+    // משאיר רק את שם הזמר: חותך כל מה שבא אחריו
     private fun cleanName(raw: String?): String {
         if (raw.isNullOrBlank() || raw == MediaStore.UNKNOWN_STRING || raw == "<unknown>") return UNKNOWN_ARTIST
-        val cleaned = raw.replace(Regex("[\\\\/:*?\"<>|]"), "_").trim().trimEnd('.')
+        var name: String = raw
+        CUT_REGEX.find(name)?.let { name = name.substring(0, it.range.first) }
+        val cleaned = name.replace(Regex("[\\\\/:*?\"<>|]"), "_").trim().trimEnd('.')
         return cleaned.ifBlank { UNKNOWN_ARTIST }
     }
 }
