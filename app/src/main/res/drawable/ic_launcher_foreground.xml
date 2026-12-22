@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- צל עדין לתיקייה -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M31,48 a4,4 0 0 1 4,-4 h14 l5,5 h23 a4,4 0 0 1 4,4 v26 a4,4 0 0 1 -4,4 h-42 a4,4 0 0 1 -4,-4 z" />
+    <!-- תיקייה -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,46 a4,4 0 0 1 4,-4 h14 l5,5 h23 a4,4 0 0 1 4,4 v26 a4,4 0 0 1 -4,4 h-42 a4,4 0 0 1 -4,-4 z" />
+    <!-- תו מוזיקלי -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M45.5,68 a4.5,3.8 0 1 0 9,0 a4.5,3.8 0 1 0 -9,0 z" />
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M53.5,68 L55.5,68 L55.5,55 L65,58 L65,54 L53.5,50.5 z" />
+    <!-- ניצוצות -->
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M78,26 l2,5 l5,2 l-5,2 l-2,5 l-2,-5 l-5,-2 l5,-2 z" />
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M28,30 l1.2,3 l3,1.2 l-3,1.2 l-1.2,3 l-1.2,-3 l-3,-1.2 l3,-1.2 z" />
+</vector>
